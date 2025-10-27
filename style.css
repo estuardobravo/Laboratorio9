@@ -1,0 +1,61 @@
+:root {
+  --bg: #0b1220;
+  --card: #121a2b;
+  --text: #eaf2ff;
+  --muted: #9fb3d1;
+  --primary: #4da3ff;
+  --secondary: #2b3957;
+  --danger: #ff6b6b;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(180deg, #0b1220 0%, #0f1f3a 100%);
+  color: var(--text);
+}
+.topbar, .foot {
+  text-align: center; padding: 16px; background: transparent;
+}
+h1 { margin: 12px 0 6px; font-weight: 700; }
+h2 { margin: 0 0 12px; }
+h3 { margin-top: 24px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 16px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+}
+.hidden { display: none; }
+
+.form-row { display: grid; gap: 8px; margin: 12px 0; }
+.form-row input[type="text"],
+.form-row input[type="password"],
+.form-row input[type="number"],
+.form-row select,
+.form-row textarea {
+  background: #0e1730; color: var(--text); border: 1px solid #223155; border-radius: 10px; padding: 10px;
+}
+
+.actions { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+button {
+  background: var(--primary); color: #001a33; border: none; padding: 10px 14px; border-radius: 12px;
+  font-weight: 700; cursor: pointer;
+}
+button.secondary { background: var(--secondary); color: var(--text); }
+button.danger { background: var(--danger); color: #fff; }
+
+.msg { color: #ffb3b3; min-height: 20px; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 16px; max-width: 1100px; margin: 0 auto; }
+@media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+.hero-img { width: 100%; border-radius: 14px; border: 1px solid #223155; }
+.logo-ext { width: 120px; opacity: 0.9; margin-top: 8px; }
+.video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border:1px solid #223155;}
+.video-wrap iframe { position: absolute; top:0; left:0; width:100%; height:100%; }
+
+.resumen { background:#0e1730; border:1px solid #223155; border-radius:12px; padding:12px; min-height:120px; }

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cracks 1201 | Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Cracks 1201 — Demo de Evaluación</h1>
+  </header>
+
+
+  <section id="login-section" class="card">
+    <h2>Inicio de sesión</h2>
+    <p>Usuario: <strong>alumno</strong> &nbsp; | &nbsp; Contraseña: <strong>2025</strong></p>
+
+    <div class="form-row">
+      <label for="user">Usuario</label>
+      <input id="user" type="text" placeholder="Ingresa tu usuario" />
+    </div>
+
+    <div class="form-row">
+      <label for="pass">Contraseña</label>
+      <input id="pass" type="password" placeholder="Ingresa tu contraseña" />
+    </div>
+
+    <button id="btnLogin">Ingresar</button>
+    <p id="login-msg" class="msg"></p>
+  </section>
+
+
+  <section id="app-section" class="hidden">
+    <div class="grid">
+
+      <div class="card">
+        <h2>Arma tu camiseta</h2>
+
+
+        <img src="img/guatemala.webp" alt="Camiseta Guatemala" class="hero-img" />
+
+
+        <div class="form-row">
+          <label for="liga">Liga / Equipo (precio base)</label>
+          <select id="liga" size="5">
+            <option value="guatemala" selected>Guatemala — Q299</option>
+            <option value="realmadrid">Real Madrid — Q399</option>
+            <option value="barcelona">Barcelona — Q389</option>
+            <option value="bayern">Bayern — Q379</option>
+            <option value="intermiami">Inter Miami — Q369</option>
+          </select>
+        </div>
+
+        <fieldset class="form-row">
+          <legend>Extras</legend>
+          <label><input type="checkbox" id="extraNombre" /> Personalización nombre y dorsal (+Q50)</label>
+          <label><input type="checkbox" id="extraParche" /> Parche edición especial (+Q30)</label>
+          <label><input type="checkbox" id="extraCaja" /> Caja premium (+Q25)</label>
+        </fieldset>
+
+
+        <fieldset class="form-row">
+          <legend>Envío</legend>
+          <label><input type="radio" name="envio" value="normal" checked /> Normal (Q25)</label>
+          <label><input type="radio" name="envio" value="express" /> Exprés (Q50)</label>
+          <label><input type="radio" name="envio" value="tienda" /> Recoger en tienda (Q0)</label>
+        </fieldset>
+
+ 
+        <div class="form-row">
+          <label for="cantidad">Cantidad</label>
+          <input id="cantidad" type="number" min="1" value="1" />
+        </div>
+
+
+        <div class="form-row">
+          <label for="notas">Notas / Comentarios</label>
+          <textarea id="notas" rows="3" placeholder="Ej.: nombre y número, instrucciones, etc."></textarea>
+        </div>
+
+
+        <div class="actions">
+          <button id="btnCalcular">Calcular total</button>
+          <button id="btnLimpiar" class="secondary">Limpiar</button>
+          <button id="btnSalir" class="danger">Salir</button>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <h2>Resumen</h2>
+        <div id="resumen" class="resumen">
+          <p>Selecciona opciones y presiona <strong>Calcular total</strong>.</p>
+        </div>
+
+
+        <h3>Video: Guatemala — Highlights</h3>
+        <div class="video-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/I18ZrUR2Fjk"
+            title="Guatemala Highlights"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+   
+        <h3>Un verdadero cracks lo lleva en la piel</h3>
+        <img src="img/Barcelona.png"
+             alt="Escudo Guatemala" class="logo-ext" />
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <small>© 2025 Cracks 1201 — Laboratorio 9</small>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
